@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY Curriculum Vitae</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #eaeaea;
+        }
+
+        .pembungkus {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            overflow: hidden;
+        }
+
+        .kiri, .kanan {
+            background: #adeef9;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .kiri {
+            flex: 1;
+            min-width: 250px;
+            max-width: 280px;
+            text-align: center;
+        }
+
+        .kanan {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .kiri img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 22px;
+            margin: 10px 0;
+            color: #000000;
+        }
+
+        h2 {
+            font-size: 18px;
+            margin-top: 20px;
+            color: #444;
+            border-bottom: 2px solid #eeeeee;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        p, li {
+            font-size: 15px;
+            line-height: 1.7;
+            text-align: left;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .pembungkus {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .kiri, .kanan {
+                max-width: 100%;
+                width: 100%;
+                padding: 20px;
+            }
+
+            .kiri img {
+                width: 130px;
+                height: 130px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+
+            h2 {
+                font-size: 17px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="pembungkus">
+
+        <div class="kiri">
+            <img src="User Image.jpg" alt="Foto Profil">
+            <h1>Jun Pandu Dwika</h1>
+            <p>Mahasiswa Teknologi Informasi</p>
+
+            <p><strong>EMAIL</strong> : <br>junpandu416@gmail.com</p>
+            <p><strong>TELEPON</strong> : <br>085 - 942 - 951 - 537</p>
+            <p><strong>ALAMAT</strong> : <br>Abiansemal, Badung, Bali</p>
+        </div>
+
+        <div class="kanan">
+            <h2>Profil</h2>
+            <p>
+                Saya adalah mahasiswa ITB Stikom Bali dengan jurusan Teknologi Informasi memiliki minat dalam bidang teknologi dan desain. Mampu bekerja dalam tim maupun individu.
+            </p>
+
+            <h2>Pendidikan</h2>
+            <ul>
+                <li>ITB Stikom Bali</li>
+                <li>SMK TI Bali Global</li>
+                <li>SMP Negeri 1 Abiansemal</li>
+            </ul>
+
+            <h2>Keahlian</h2>
+            <ul>
+                <li>HTML, CSS</li>
+                <li>Java</li>
+                <li>C++</li>
+            </ul>
+
+            <h2>Pengalaman</h2>
+            <ul>
+                <li>Membuat website sederhana menggunakan HTML dan CSS</li>
+            </ul>
+
+        </div>
+    </div>
+
+</body>
+</html>
